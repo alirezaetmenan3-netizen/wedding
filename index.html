@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PAYAM &amp; MAHSA · Wedding Invitation</title>
+<title>PAYAM &amp; MAHSA</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#455f42;--glass:rgba(236,244,226,.42)}
 *{box-sizing:border-box;margin:0}
-html,body{min-height:100%}
+html,body{min-height:100%;max-width:100%;overflow-x:hidden}
 body{font-family:'Noto Serif',Georgia,serif;color:var(--ink);text-align:center;overflow-x:hidden;
 background:radial-gradient(ellipse at 20% 10%,#b9cfa3,transparent 55%),radial-gradient(ellipse at 85% 60%,#9db98c,transparent 55%),linear-gradient(170deg,#a9c394,#c9d8b2 40%,#8fae82)}
 #fl{display:none;position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 #bg{position:fixed;inset:-24px;z-index:-1;background:linear-gradient(rgba(140,175,125,.5),rgba(100,140,95,.55)),var(--p2) center/cover no-repeat;filter:blur(3px) saturate(1.15)}
 .wrap{position:relative;z-index:1;max-width:440px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 16px max(40px,env(safe-area-inset-bottom))}
 .glass{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.65);box-shadow:0 10px 36px rgba(60,90,55,.18)}
-.hero{border-radius:220px 220px 30px 30px;min-height:575px;padding:80px 20px 0;margin:30px 24px 26px;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden;background:linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,0) 40%),var(--ph) center bottom/cover no-repeat;text-shadow:0 1px 8px rgba(255,255,255,.8)}
+.hero{border-radius:220px 220px 30px 30px;min-height:575px;padding:105px 20px 0;margin:30px 24px 26px;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden;background:linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,0) 40%),var(--ph) center bottom/cover no-repeat;text-shadow:0 1px 8px rgba(255,255,255,.8)}
 .cg{font-family:'Cormorant Garamond',serif}
 .hero .n{font-size:40px;font-weight:300;line-height:1.05;letter-spacing:.04em}
 .hero .a{font-size:36px;font-style:italic;margin:0 4px}
@@ -28,7 +28,7 @@ p{line-height:1.8;font-size:17px}
 .date b{font-size:56px;font-weight:300;padding:0 16px;border-inline:1.5px solid rgba(69,95,66,.5);font-family:'Cormorant Garamond',serif}
 .rev{opacity:0;transform:translateY(24px);transition:.9s}
 .rev.in{opacity:1;transform:none}
-.gal{position:relative;height:430px;margin:8px -6px 0;perspective:900px}
+.gal{overflow:hidden;position:relative;height:430px;margin:8px -6px 0;perspective:900px}
 .gal img{position:absolute;top:0;left:50%;width:62%;height:400px;object-fit:cover;border-radius:22px;border:1px solid rgba(255,255,255,.7);box-shadow:0 14px 30px rgba(40,60,35,.3);transition:transform .8s,opacity .8s,filter .8s}
 .cnt{font-size:12px;letter-spacing:.2em;margin-top:6px;opacity:.7}
 .cd{display:flex;justify-content:center;gap:8px}
@@ -48,7 +48,7 @@ p{line-height:1.8;font-size:17px}
 </head>
 <body>
 <div id="bg"></div>
-<div id="cv"><div class="cg" style="font-size:13px;letter-spacing:.35em;margin-bottom:24px">WEDDING INVITATION</div><div class="n2">PAYAM</div><div class="a2">&amp;</div><div class="n2">MAHSA</div><button id="op">OPEN INVITATION</button></div>
+<div id="cv"><div class="n2">PAYAM</div><div class="a2">&amp;</div><div class="n2">MAHSA</div><button id="op">OPEN INVITATION</button></div>
 <svg id="fl" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 800">
 <defs>
 <g id="f"><g fill="#fbf8ee" stroke="#e3dcc2" stroke-width=".8"><ellipse cx="0" cy="-15" rx="10" ry="16"/><ellipse cx="0" cy="-15" rx="10" ry="16" transform="rotate(72)"/><ellipse cx="0" cy="-15" rx="10" ry="16" transform="rotate(144)"/><ellipse cx="0" cy="-15" rx="10" ry="16" transform="rotate(216)"/><ellipse cx="0" cy="-15" rx="10" ry="16" transform="rotate(288)"/></g><circle r="5" fill="#d9bf5c"/></g>
@@ -61,7 +61,7 @@ p{line-height:1.8;font-size:17px}
 <use href="#p" transform="translate(8 600) rotate(-20) scale(2)"/><use href="#f" transform="translate(375 560) scale(1.6)"/><use href="#f" transform="translate(30 700) scale(2.2)"/><use href="#f" transform="translate(360 770) scale(2.6)"/><use href="#p" transform="translate(120 790) rotate(10) scale(1.5)"/>
 </svg>
 <div class="wrap">
- <section class="glass hero rev"><div class="cg k">WEDDING INVITATION</div><div class="cg n">PAYAM <span class="a">&amp;</span> MAHSA</div></section>
+ <section class="glass hero rev"><div class="cg n">PAYAM <span class="a">&amp;</span> MAHSA</div></section>
 
  <section class="glass card rev">
   <h2>Ceremony Info</h2>
